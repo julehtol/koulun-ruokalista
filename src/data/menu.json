@@ -1,9 +1,9 @@
 {
   "school": "Peruskoulut, lukio ja EsEDU (Keskuskatu)",
   "source": {
-    "pdfUrl": "https://pieksamaentukipalvelut.fi/wp-content/uploads/2026/10/8-RUOKALISTA-Koulut-19.10.-29.11-2026.pdf",
+    "pdfUrl": "https://pieksamaentukipalvelut.fi/wp-content/uploads/2026/11/9.-RUOKALISTA-Koulut-30.11.2026-10.1.2027.pdf",
     "listPageUrl": "https://pieksamaentukipalvelut.fi/ruokalistat/",
-    "updatedAt": "2026-11-08"
+    "updatedAt": "2026-11-29"
   },
   "days": [
     { "date": "2026-07-27", "main": "Aurinkoinen broilerkastike", "vegetarian": "Kookos-kasvispata", "sides": ["Riisi-monivilja"] },
@@ -90,6 +90,25 @@
     { "date": "2026-11-24", "main": "Uunimakkara", "vegetarian": "Vegenakki", "sides": ["Porkkana-perunasose"] },
     { "date": "2026-11-25", "main": "Broilerikastike", "vegetarian": "Nyhtökaurakastike", "sides": ["Ohrahelmi"] },
     { "date": "2026-11-26", "main": "Palermon pasta", "vegetarian": "Palermon pasta", "sides": ["Herne"] },
-    { "date": "2026-11-27", "main": "Jauhelihakeitto", "vegetarian": "Kurpitsa-linssikeitto", "sides": ["Sekaleipä", "Ruisleipä"] }
+    { "date": "2026-11-27", "main": "Jauhelihakeitto", "vegetarian": "Kurpitsa-linssikeitto", "sides": ["Sekaleipä", "Ruisleipä"] },
+    { "date": "2026-11-30", "main": "Aurinkoinen broilerkastike", "vegetarian": "Kookos-kasvispata", "sides": ["Riisi-monivilja"] },
+    { "date": "2026-12-01", "main": "Kalakeitto", "vegetarian": "Värikäs linssikeitto", "sides": ["Ruisleipä"] },
+    { "date": "2026-12-02", "main": "Jauhelihalasagnette", "vegetarian": "Kasvislasagnette", "sides": ["Parsakaali"] },
+    { "date": "2026-12-03", "main": "Itsenäisyysateria: Jauhelihapihvit, sipulirenkaat", "vegetarian": "Kasvispihvi, kastike", "sides": ["Kermaperunat"] },
+    { "date": "2026-12-04", "main": "Riisipuuro", "vegetarian": "Porkkanasosekeitto", "sides": ["Sämpylä", "Keittokinkku"] },
+    { "date": "2026-12-07", "main": "Kasvisbolognese", "vegetarian": "Kasvisbolognese", "sides": ["Minispagetti", "Herne-maissi"] },
+    { "date": "2026-12-08", "main": "Kalapuikot", "vegetarian": "Vegepuikko", "sides": ["Perunasose", "Ruohosipulidippi"] },
+    { "date": "2026-12-09", "main": "Broileririisivuoka", "vegetarian": "Vihannesriisivuoka", "sides": ["Herne"] },
+    { "date": "2026-12-10", "main": "Ohrapuuro", "vegetarian": "Kookos-bataattikeitto", "sides": ["Kauraleipä", "Kaiserwursti"] },
+    { "date": "2026-12-11", "main": "Lihapullat, kastike", "vegetarian": "Kasvispyörykät, kastike", "sides": ["Perunat"] },
+    { "date": "2026-12-14", "main": "Butter Chicken", "vegetarian": "Murea Red Curry", "sides": ["Riisi", "Parsakaali"] },
+    { "date": "2026-12-15", "main": "Pinaattiohukaiset", "vegetarian": "Pinaattiohukaiset", "sides": ["Perunasose", "Puolukkahillo"] },
+    { "date": "2026-12-16", "main": "Jouluateria: Kinkku, kastike", "vegetarian": "Vöner, kastike", "sides": ["Perunat", "Porkkanalaatikko", "Herne"] },
+    { "date": "2026-12-17", "main": "Hernekeitto", "vegetarian": "Bataattisosekeitto", "sides": ["Sekaleipä", "Juusto"] },
+    { "date": "2026-12-18", "main": "Kirjolohipihvit", "vegetarian": "Marokko-kasvispihvi", "sides": ["Perunat", "Kermaviili-tillikastike"] },
+    { "date": "2026-12-21", "main": "Jouluinen makkarakastike", "vegetarian": "Chili Sin Carne", "sides": ["Perunat"] },
+    { "date": "2026-12-22", "main": "Riisipuuro", "vegetarian": "Riisipuuro" },
+    { "date": "2027-01-07", "main": "Lempeä kanakeitto", "vegetarian": "Borch-kasviskeitto", "sides": ["Sekaleipä", "Ruisleipä"] },
+    { "date": "2027-01-08", "main": "Jauhelihakastike", "vegetarian": "Kasvisbolognese", "sides": ["Perunat", "Herne"] }
   ]
 }
